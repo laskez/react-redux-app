@@ -1,0 +1,63 @@
+/* Всё по центру, максимально просто */
+
+.cart-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;  /* ← всё по центру */
+}
+
+.cart-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.add-button {
+  padding: 5px 10px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.items-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;  /* ← карточки по центру */
+}
+
+.cart-card {
+  border: 1px solid black;
+  padding: 10px;
+  width: 180px;
+  text-align: center;  /* ← текст внутри карточки по центру */
+}
+
+.item-title {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.counter-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;  /* ← кнопки по центру */
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.counter-button {
+  font-size: 18px;
+  width: 30px;
+  cursor: pointer;
+}
+
+.item-count {
+  font-size: 18px;
+  min-width: 30px;
+  text-align: center;
+}
+
+.empty-cart {
+  margin-top: 20px;
+  color: gray;
+}
