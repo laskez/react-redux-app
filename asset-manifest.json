@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-redux/static/css/main.0e0bf0a5.css",
+    "main.js": "/react-redux/static/js/main.949211a8.js",
+    "index.html": "/react-redux/index.html",
+    "main.0e0bf0a5.css.map": "/react-redux/static/css/main.0e0bf0a5.css.map",
+    "main.949211a8.js.map": "/react-redux/static/js/main.949211a8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0e0bf0a5.css",
+    "static/js/main.949211a8.js"
+  ]
+}
